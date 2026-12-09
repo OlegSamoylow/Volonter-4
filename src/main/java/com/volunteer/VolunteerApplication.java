@@ -61,7 +61,7 @@ public class VolunteerApplication implements CommandLineRunner {
                 StandardCharsets.UTF_8))) {
             List<String[]> records = reader.readAll();
 
-            records.remove(0); // Видалити перший рядок з назвами стовпців
+            records.remove(0); 
 
             List<VolunteerShift> shiftList = new ArrayList<>();
             for (String[] record : records) {
