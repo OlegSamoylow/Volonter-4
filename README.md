@@ -9,7 +9,7 @@
 
 ## Кроки виконання
 1. Встановив MongoDB Community Server (Complete -> "Run service as Network Service user") і MongoDB Compass.
-1. У Compass створіть базу даних `volunteer` і колекцію `volunteer-shift`.
+1. У Compass створив базу даних `volunteer` і колекцію `volunteer-shift`.
 1. Запустив: `mvn exec:java -D"exec.mainClass=com.volunteer.VolunteerApplication"`.
 1. Виконав команди послідовно: 1, 2, 3, 1, 4.
 
