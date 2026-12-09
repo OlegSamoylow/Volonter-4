@@ -3,10 +3,7 @@ package com.volunteer;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.mongodb.core.mapping.Document;
 
-/*
-  Колекція, в якій зберігається документ бази даних MongoDB, що представляє
-  запис про участь волонтера у зміні громадського проєкту волонтерського центру.
-*/
+
 @Document(collection = "volunteer-shift")
 public class VolunteerShift {
     @Id
