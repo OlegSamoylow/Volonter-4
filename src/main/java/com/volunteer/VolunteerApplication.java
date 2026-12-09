@@ -12,18 +12,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Scanner;
 
-/**
- * Додаток для обліку участі волонтерів у змінах громадських проєктів волонтерського центру.
- *
- * Дійові особи: волонтер, координатор, керівник центру.
- *
- * Методи:
- * - main(String[] args): запускає додаток Spring Boot.
- * - run(String... args): виводить меню для користувача і виконує обрану команду.
- * - addShiftsFromCsv(): додає записи про участь у змінах з CSV-файлу до бази даних.
- * - viewAllShifts(): виводить усі записи про участь у змінах з бази даних.
- * - dropAllShifts(): видаляє всі записи про участь у змінах з бази даних.
- */
+
 @SpringBootApplication
 public class VolunteerApplication implements CommandLineRunner {
 
